@@ -1,0 +1,23 @@
+[
+  {
+    "type": "STREAM",
+    "stream": {
+      "stream_state": { "filed": "2999-01-01" },
+      "stream_descriptor": { "name": "form_d_raises" }
+    }
+  },
+  {
+    "type": "STREAM",
+    "stream": {
+      "stream_state": { "date": "2999-01-01" },
+      "stream_descriptor": { "name": "layoffs" }
+    }
+  },
+  {
+    "type": "STREAM",
+    "stream": {
+      "stream_state": { "filed": "2999-01-01" },
+      "stream_descriptor": { "name": "executive_changes" }
+    }
+  }
+]
