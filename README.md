@@ -9,3 +9,7 @@ Layout follows the airbytehq/airbyte repository so the folder can be copied in a
 - `check_manifest.py` : reads every stream through the Airbyte CDK against mocked answers (needs `pip install airbyte-cdk responses pyyaml`); only the public demo key appears in the files
 
 Status: not yet submitted to Airbyte. The Airbyte acceptance tests (`airbyte-ci connectors test`) have not been run. MIT licence.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
