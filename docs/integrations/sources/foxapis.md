@@ -47,7 +47,7 @@ The FoxAPIs source reads sourced records about US companies from the [FoxAPIs RE
 ## Limitations
 
 - The API limits one search to 93 days, so the connector reads in windows of 90 days from the start date to today.
-- The records are for research. Do not use them to decide on credit, employment, housing or insurance eligibility.
+- The records are for research. Do not use them to decide on credit, housing or insurance eligibility.
 
 ## Rate limits
 
